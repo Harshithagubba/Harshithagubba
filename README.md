@@ -40,7 +40,8 @@ Coming soon! I'm working on independent projects to showcase my engineering skil
 
 📫 Connect With Me
 
-- GitHub: "@Harshithagubba" (https://github.com/Harshithagubba)
+- GitHub: ![harshithagubba](https://github.com/Harshithagubba)
+- LinkedIn: ![Harshitha Gubba](https://www.linkedin.com/in/harshitha-gubba-b427b1264/)
 
 ---
 
